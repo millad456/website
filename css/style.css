@@ -222,7 +222,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .project-card.featured { grid-column: 1 / -1; }
 .featured p { max-width: 72ch; }
-.featured h3 { font-size: 1.5rem; }
+.project-card.featured h3 { font-size: 1.5rem; }
 .project-card:hover { border-color: var(--muted); }
 .project-card h3 { font-size: 1.1875rem; }
 .project-card h3 a { text-decoration: none; }
