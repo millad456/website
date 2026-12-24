@@ -221,6 +221,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .project-card.featured { grid-column: 1 / -1; }
+/* The featured card fills row one, so an even last card would sit alone */
+.project-card:last-child:nth-child(even) { grid-column: 1 / -1; }
 .featured p { max-width: 72ch; }
 .project-card.featured h3 { font-size: 1.5rem; }
 .project-card:hover { border-color: var(--muted); }
